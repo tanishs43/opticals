@@ -2,6 +2,7 @@ export const ASSETS = {
   backgrounds: {
     heroStudio: "/assets/backgrounds/hero-studio.jpg",
     collectionsBg: "/assets/backgrounds/collections-bg.jpg",
+    mobileLensBg: "/assets/backgrounds/mobile-lens-bg.jpg",
   },
   videos: {
     heroTransition: "/assets/videos/hero-transition.mp4",

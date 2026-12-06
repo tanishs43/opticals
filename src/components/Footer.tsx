@@ -40,7 +40,7 @@ export function Footer() {
   return (
     <footer
       id="footer"
-      className="relative z-20 overflow-hidden bg-[#FAF7F4] border-t border-[#101C32]/8 pt-20 pb-10 px-5 sm:px-8 lg:px-12"
+      className="relative z-20 overflow-hidden bg-[#FAF7F4] border-t border-[#101C32]/8 pt-12 sm:pt-20 pb-8 sm:pb-10 px-4 sm:px-8 lg:px-12"
     >
       {/* Subtle Botanical Studio Background matching Collections & About */}
       <div className="absolute inset-0 z-0 pointer-events-none">
@@ -55,13 +55,13 @@ export function Footer() {
 
       <div className="relative z-10 max-w-7xl mx-auto">
         {/* Top Editorial Invitation Strip */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-12">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 sm:gap-6 pb-8 sm:pb-12">
           <div>
             <div className="inline-flex items-center gap-3 text-[11px] uppercase tracking-[0.22em] text-[#4E5663] font-medium">
               <span>Vistara Opticals</span>
               <span className="w-10 h-[1px] bg-[#101C32]/25" />
             </div>
-            <h2 className="mt-3 text-3xl sm:text-4xl lg:text-[42px] leading-[1.1] tracking-[-0.02em] text-[#101C32]">
+            <h2 className="mt-2.5 sm:mt-3 text-2xl sm:text-4xl lg:text-[42px] leading-[1.1] tracking-[-0.02em] text-[#101C32]">
               <span className="font-serif font-semibold">See the World in</span>{" "}
               <span className="font-serif italic font-normal text-[#34622B]">
                 Finer Detail.
@@ -69,17 +69,17 @@ export function Footer() {
             </h2>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2.5 sm:gap-3">
             <a
               href="#showroom"
-              className="group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#101C32] text-[#FAF7F4] text-xs sm:text-sm font-medium shadow-[0_10px_24px_rgba(16,28,50,0.14)] hover:bg-[#192A48] transition-all duration-300"
+              className="group inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3 rounded-full bg-[#101C32] text-[#FAF7F4] text-xs sm:text-sm font-medium shadow-[0_10px_24px_rgba(16,28,50,0.14)] hover:bg-[#192A48] transition-all duration-300"
             >
               <span>Visit Showroom</span>
-              <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+              <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform duration-300 group-hover:translate-x-1" />
             </a>
             <a
-              href="#showcase"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#F3EFEB] border border-[#101C32]/12 text-[#101C32] text-xs sm:text-sm font-medium hover:bg-white transition-colors"
+              href="#collections"
+              className="inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3 rounded-full bg-[#F3EFEB] border border-[#101C32]/12 text-[#101C32] text-xs sm:text-sm font-medium hover:bg-white transition-colors"
             >
               <span>Explore Frames</span>
             </a>
@@ -87,13 +87,13 @@ export function Footer() {
         </div>
 
         {/* Main Cream & Ivory Glass Card */}
-        <div className="rounded-3xl bg-white/80 backdrop-blur-md border border-[#101C32]/8 shadow-[0_16px_44px_rgba(16,28,50,0.05)] p-7 sm:p-10 lg:p-12">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10">
+        <div className="rounded-3xl bg-white/80 backdrop-blur-md border border-[#101C32]/8 shadow-[0_16px_44px_rgba(16,28,50,0.05)] p-5 sm:p-10 lg:p-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-7 sm:gap-10">
             {/* Brand Column */}
-            <div className="lg:col-span-4">
+            <div className="lg:col-span-4 pb-5 sm:pb-0 border-b sm:border-b-0 border-[#101C32]/8">
               <a
                 href="#home"
-                className="inline-flex items-center gap-2.5 text-xl tracking-tight text-[#101C32]"
+                className="inline-flex items-center gap-2.5 text-lg sm:text-xl tracking-tight text-[#101C32]"
               >
                 <span className="w-9 h-9 rounded-xl bg-[#F3EFEB] border border-[#101C32]/8 flex items-center justify-center text-[#34622B]">
                   <Glasses className="w-5 h-5" strokeWidth={1.7} />
@@ -103,12 +103,12 @@ export function Footer() {
                   <span className="font-normal">Opticals</span>
                 </span>
               </a>
-              <p className="mt-4 text-sm text-[#4E5663] leading-relaxed max-w-xs">
+              <p className="mt-3 sm:mt-4 text-xs sm:text-sm text-[#4E5663] leading-relaxed max-w-xs">
                 Experience a clearer, sharper and wider world with precision
                 lenses and thoughtfully sculpted eyewear.
               </p>
 
-              <div className="mt-6 flex items-center gap-2.5">
+              <div className="mt-4 sm:mt-6 flex items-center gap-2.5">
                 {(
                   [
                     { name: "instagram", label: "Instagram", href: "#footer" },
@@ -128,50 +128,53 @@ export function Footer() {
               </div>
             </div>
 
-            {/* Navigation */}
-            <div className="lg:col-span-2">
-              <h3 className="text-[11px] uppercase tracking-[0.2em] font-semibold text-[#101C32]">
-                Navigation
-              </h3>
-              <ul className="mt-4 space-y-2.5">
-                {NAV_LINKS.map((link) => (
-                  <li key={link.label}>
-                    <a
-                      href={link.href}
-                      className="text-sm text-[#4E5663] hover:text-[#101C32] transition-colors"
-                    >
-                      {link.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            {/* Navigation & Collections side-by-side 2-column on mobile, unpacked on sm+ */}
+            <div className="grid grid-cols-2 gap-6 sm:contents">
+              {/* Navigation */}
+              <div className="lg:col-span-2">
+                <h3 className="text-[11px] uppercase tracking-[0.2em] font-semibold text-[#101C32]">
+                  Navigation
+                </h3>
+                <ul className="mt-3 sm:mt-4 space-y-2 sm:space-y-2.5">
+                  {NAV_LINKS.map((link) => (
+                    <li key={link.label}>
+                      <a
+                        href={link.href}
+                        className="text-xs sm:text-sm text-[#4E5663] hover:text-[#101C32] transition-colors"
+                      >
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
 
-            {/* Collections */}
-            <div className="lg:col-span-3">
-              <h3 className="text-[11px] uppercase tracking-[0.2em] font-semibold text-[#101C32]">
-                Collections
-              </h3>
-              <ul className="mt-4 space-y-2.5">
-                {COLLECTION_LINKS.map((link) => (
-                  <li key={link.label}>
-                    <a
-                      href={link.href}
-                      className="text-sm text-[#4E5663] hover:text-[#101C32] transition-colors"
-                    >
-                      {link.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
+              {/* Collections */}
+              <div className="lg:col-span-3">
+                <h3 className="text-[11px] uppercase tracking-[0.2em] font-semibold text-[#101C32]">
+                  Collections
+                </h3>
+                <ul className="mt-3 sm:mt-4 space-y-2 sm:space-y-2.5">
+                  {COLLECTION_LINKS.map((link) => (
+                    <li key={link.label}>
+                      <a
+                        href={link.href}
+                        className="text-xs sm:text-sm text-[#4E5663] hover:text-[#101C32] transition-colors"
+                      >
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
 
             {/* Showroom & Contact */}
-            <div className="lg:col-span-3">
+            <div className="lg:col-span-3 pt-5 sm:pt-0 border-t sm:border-t-0 border-[#101C32]/8">
               <h3 className="text-[11px] uppercase tracking-[0.2em] font-semibold text-[#101C32]">
                 Showroom &amp; Care
               </h3>
-              <ul className="mt-4 space-y-3 text-sm text-[#4E5663]">
+              <ul className="mt-3 sm:mt-4 space-y-2.5 sm:space-y-3 text-xs sm:text-sm text-[#4E5663]">
                 <li className="flex items-start gap-2.5">
                   <MapPin className="w-4 h-4 text-[#34622B] shrink-0 mt-0.5" />
                   <span>
@@ -196,14 +199,14 @@ export function Footer() {
         </div>
 
         {/* Bottom Copyright Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#4E5663]">
+        <div className="pt-6 sm:pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-xs text-[#4E5663] text-center sm:text-left">
           <p>&copy; 2026 Vistara Opticals. All rights reserved.</p>
-          <div className="flex items-center gap-6">
-            <a href="#gallery" className="hover:text-[#101C32] transition-colors">
-              Gallery
+          <div className="flex items-center gap-5 sm:gap-6">
+            <a href="#collections" className="hover:text-[#101C32] transition-colors">
+              Collections
             </a>
-            <a href="#eyecare" className="hover:text-[#101C32] transition-colors">
-              Prescription Policy
+            <a href="#about" className="hover:text-[#101C32] transition-colors">
+              About
             </a>
             <a
               href="/admin"

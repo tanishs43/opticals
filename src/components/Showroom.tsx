@@ -89,27 +89,35 @@ export function Showroom() {
       id="showroom"
       className="relative z-20 lg:h-[130vh] bg-[#FAF7F4]"
     >
-      {/* Sticky Full-Viewport Shop Showcase with Scroll Zoom-In */}
-      <div className="lg:sticky lg:top-0 lg:h-screen w-full overflow-hidden flex items-end lg:items-center py-16 lg:py-0 px-5 sm:px-8 lg:px-12">
-        {/* Zooming Store Photograph */}
+      {/* Sticky Full-Viewport Shop Showcase on Desktop, Clean Stacked Card on Mobile */}
+      <div className="lg:sticky lg:top-0 lg:h-screen w-full overflow-hidden flex flex-col lg:flex-row lg:items-center py-12 sm:py-16 lg:py-0 px-5 sm:px-8 lg:px-12 gap-6 lg:gap-0">
+        {/* Mobile Store Photo Card (visible cleanly above text on phones) */}
+        <div className="lg:hidden w-full max-w-xl mx-auto rounded-3xl overflow-hidden aspect-[16/10] border border-[#101C32]/10 shadow-md">
+          <img
+            src={ASSETS.showroom.main}
+            alt="Vistara Opticals Flagship Store Interior"
+            className="w-full h-full object-cover object-center"
+          />
+        </div>
+
+        {/* Desktop Zooming Store Photograph */}
         <motion.div
           style={{ scale: imageScale }}
-          className="absolute inset-0 z-0 pointer-events-none will-change-transform"
+          className="hidden lg:block absolute inset-0 z-0 pointer-events-none will-change-transform"
         >
           <img
             src={ASSETS.showroom.main}
             alt="Vistara Opticals Flagship Store Interior"
             className="w-full h-full object-cover object-center"
           />
-          {/* Warm cream & subtle navy readability vignette */}
-          <div className="absolute inset-0 bg-gradient-to-t from-[#101C32]/60 via-[#101C32]/15 to-transparent lg:bg-gradient-to-r lg:from-[#FAF7F4]/92 lg:via-[#FAF7F4]/55 lg:to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#FAF7F4]/92 via-[#FAF7F4]/55 to-transparent" />
         </motion.div>
 
         {/* Visit Our Shop Editorial Card */}
         <div className="relative z-10 max-w-7xl mx-auto w-full">
           <motion.div
             style={{ y: cardY, opacity: cardOpacity }}
-            className="w-full max-w-lg rounded-3xl bg-[#FAF7F4]/92 backdrop-blur-md border border-[#101C32]/10 p-7 sm:p-10 shadow-[0_24px_60px_rgba(16,28,50,0.14)]"
+            className="w-full max-w-lg mx-auto lg:mx-0 rounded-3xl bg-[#FAF7F4]/95 lg:bg-[#FAF7F4]/92 backdrop-blur-md border border-[#101C32]/10 p-6 sm:p-10 shadow-[0_16px_44px_rgba(16,28,50,0.1)] max-lg:!transform-none max-lg:!opacity-100"
           >
             <div className="inline-flex items-center gap-3 text-[11px] uppercase tracking-[0.22em] text-[#4E5663] font-medium">
               <span>Visit Our Shop</span>

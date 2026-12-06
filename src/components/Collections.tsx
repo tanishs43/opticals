@@ -86,9 +86,9 @@ function CollectionCard({
       type="button"
       style={{ y: cardY }}
       onClick={() => onSelect(col.category)}
-      className="group text-left rounded-2xl sm:rounded-3xl bg-white/95 backdrop-blur-sm overflow-hidden border border-[#101C32]/6 shadow-[0_12px_32px_rgba(16,28,50,0.06)] hover:shadow-[0_20px_46px_rgba(16,28,50,0.12)] hover:-translate-y-1 transition-shadow duration-300 cursor-pointer flex flex-col will-change-transform"
+      className="group text-left rounded-2xl sm:rounded-3xl bg-white/95 backdrop-blur-sm overflow-hidden border border-[#101C32]/6 shadow-[0_10px_28px_rgba(16,28,50,0.06)] hover:shadow-[0_20px_46px_rgba(16,28,50,0.12)] lg:hover:-translate-y-1 transition-shadow duration-300 cursor-pointer flex flex-col max-lg:!transform-none"
     >
-      <div className="relative aspect-[16/9.5] w-full overflow-hidden bg-[#F3EFEB]">
+      <div className="relative aspect-[16/10] sm:aspect-[16/9.5] w-full overflow-hidden bg-[#F3EFEB]">
         <img
           src={col.image}
           alt={col.title}
@@ -96,23 +96,23 @@ function CollectionCard({
         />
       </div>
 
-      <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between">
+      <div className="p-3.5 sm:p-5 flex-1 flex flex-col justify-between">
         <div>
           <Icon
-            className="w-4 h-4 text-[#101C32]/75 mb-2"
+            className="w-4 h-4 text-[#101C32]/75 mb-1.5 sm:mb-2"
             strokeWidth={1.6}
           />
-          <h3 className="text-base sm:text-lg font-semibold text-[#101C32] tracking-tight">
+          <h3 className="text-sm sm:text-lg font-semibold text-[#101C32] tracking-tight">
             {col.title}
           </h3>
         </div>
 
-        <div className="mt-1.5 flex items-end justify-between gap-2.5">
-          <p className="text-xs text-[#4E5663] leading-snug">
+        <div className="mt-1.5 flex items-end justify-between gap-2">
+          <p className="text-[11px] sm:text-xs text-[#4E5663] leading-snug">
             {col.subtitle}
           </p>
-          <span className="w-7 h-7 rounded-full bg-[#F3EFEB] flex items-center justify-center text-[#101C32] shrink-0 group-hover:bg-[#101C32] group-hover:text-[#FAF7F4] transition-colors duration-300">
-            <ArrowRight className="w-3.5 h-3.5" />
+          <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-[#F3EFEB] flex items-center justify-center text-[#101C32] shrink-0 group-hover:bg-[#101C32] group-hover:text-[#FAF7F4] transition-colors duration-300">
+            <ArrowRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
           </span>
         </div>
       </div>
@@ -151,7 +151,7 @@ export function Collections() {
       className="relative z-20 lg:h-[128vh] bg-[#FCF1EB]"
     >
       {/* Sticky 100vh Viewport Stage on Desktop so Collections pauses cleanly on screen */}
-      <div className="lg:sticky lg:top-0 lg:h-screen w-full overflow-hidden flex items-center py-14 sm:py-16 lg:py-0 px-5 sm:px-8 lg:px-12">
+      <div className="lg:sticky lg:top-0 lg:h-screen w-full overflow-hidden flex items-center py-10 sm:py-14 lg:py-0 px-5 sm:px-8 lg:px-12">
         {/* Parallax Background Studio Image */}
         <motion.div
           style={{ scale: bgScale }}
@@ -165,7 +165,7 @@ export function Collections() {
           />
         </motion.div>
 
-        <div className="relative z-10 max-w-7xl mx-auto w-full pt-8 lg:pt-10">
+        <div className="relative z-10 max-w-7xl mx-auto w-full pt-2 lg:pt-10">
           {/* Compact Centered Header */}
           <div className="text-center max-w-2xl mx-auto mb-7 sm:mb-9">
             <div className="inline-flex items-center gap-4 text-[11px] uppercase tracking-[0.22em] text-[#4E5663] font-medium">
@@ -187,8 +187,8 @@ export function Collections() {
             </p>
           </div>
 
-          {/* 4 Collection Cards with Smooth Settle */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {/* 4 Collection Cards: clean 2x2 grid on mobile, 4-col on desktop */}
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5">
             {COLLECTION_CARDS.map((col) => (
               <CollectionCard
                 key={col.id}

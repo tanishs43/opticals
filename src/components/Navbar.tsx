@@ -24,8 +24,11 @@ export function Navbar() {
 
       for (const link of NAV_LINKS) {
         const id = link.href.replace("#", "");
-        const el = document.getElementById(id);
-        if (!el) continue;
+        let el = document.getElementById(id);
+        if (el && el.offsetParent === null && id === "lens-technology") {
+          el = document.getElementById("lens-technology-mobile");
+        }
+        if (!el || el.offsetParent === null) continue;
         const elTop = el.getBoundingClientRect().top + window.scrollY;
         if (triggerY >= elTop) {
           current = link.label;
@@ -49,12 +52,12 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="fixed top-0 inset-x-0 z-40 pointer-events-none">
+    <header className="fixed top-0 left-0 right-0 z-50 pt-[env(safe-area-inset-top)] pointer-events-none">
       <div
         className={`mx-auto transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] pointer-events-auto ${
           scrolled
-            ? "mt-3 max-w-5xl px-4 sm:px-6"
-            : "mt-0 max-w-7xl px-5 sm:px-8 lg:px-12"
+            ? "pt-3 max-w-5xl px-4 sm:px-6"
+            : "pt-2 sm:pt-0 max-w-7xl px-5 sm:px-8 lg:px-12"
         }`}
       >
         <nav
@@ -69,7 +72,7 @@ export function Navbar() {
           <a
             href="#home"
             onClick={() => setActiveNav("Home")}
-            className="text-base sm:text-lg tracking-tight text-[#101C32] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#101C32]/40 rounded-sm shrink-0"
+            className="text-base sm:text-lg tracking-tight text-[#101C32] outline-none focus:outline-none focus-visible:outline-none shrink-0"
           >
             <span className="font-bold">Vistara</span>{" "}
             <span className="font-normal text-[#101C32]/85">Opticals</span>

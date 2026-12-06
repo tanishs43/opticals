@@ -72,7 +72,7 @@ export function AboutSection() {
     <section
       ref={sectionRef}
       id="about"
-      className="relative py-24 sm:py-32 px-5 sm:px-8 lg:px-12 overflow-hidden bg-[#FAF7F4]"
+      className="relative py-16 sm:py-24 lg:py-32 px-5 sm:px-8 lg:px-12 overflow-hidden bg-[#FAF7F4]"
     >
       {/* Parallax Studio Background with Botanical Leaves & Soft Curves */}
       <motion.div
@@ -154,7 +154,7 @@ export function AboutSection() {
         </motion.div>
 
         {/* Right Column: Layered Parallax Showroom Collage + 2 Floating Inset Photos */}
-        <div className="lg:col-span-7 relative pb-12 sm:pb-16">
+        <div className="lg:col-span-7 relative pb-4 sm:pb-16">
           {/* Main Organic Rounded Showroom Frame */}
           <motion.div
             style={{ y: mainPhotoY }}
@@ -162,7 +162,7 @@ export function AboutSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-            className="relative aspect-[16/11] w-full overflow-hidden rounded-tl-[4rem] rounded-tr-[2.5rem] rounded-bl-[2.5rem] rounded-br-[4rem] border-4 border-[#FAF7F4] shadow-[0_24px_60px_rgba(16,28,50,0.12)] bg-[#F3EFEB] will-change-transform group"
+            className="relative aspect-[16/11] w-full overflow-hidden rounded-3xl sm:rounded-tl-[4rem] sm:rounded-tr-[2.5rem] sm:rounded-bl-[2.5rem] sm:rounded-br-[4rem] border-4 border-[#FAF7F4] shadow-[0_20px_50px_rgba(16,28,50,0.12)] bg-[#F3EFEB] max-lg:!transform-none group"
           >
             <img
               src={ASSETS.showroom.aboutMain}
@@ -172,12 +172,12 @@ export function AboutSection() {
           </motion.div>
 
           {/* Two Overlapping Inset Photos with Independent Parallax Depth */}
-          <div className="relative sm:absolute sm:right-4 sm:bottom-0 mt-4 sm:mt-0 flex items-end justify-end gap-3 sm:gap-4 z-20">
+          <div className="relative sm:absolute sm:right-4 sm:bottom-0 -mt-8 sm:mt-0 px-3 sm:px-0 flex items-end justify-end gap-3 sm:gap-4 z-20">
             <motion.div
               style={{ y: phoropterY }}
               whileHover={shouldReduceMotion ? undefined : { y: -6, scale: 1.02 }}
               transition={{ duration: 0.3 }}
-              className="w-36 sm:w-48 aspect-[4/3] rounded-[1.5rem] overflow-hidden border-4 border-[#FAF7F4] shadow-[0_16px_38px_rgba(16,28,50,0.16)] bg-[#F3EFEB] will-change-transform"
+              className="w-32 sm:w-48 aspect-[4/3] rounded-2xl sm:rounded-[1.5rem] overflow-hidden border-4 border-[#FAF7F4] shadow-[0_14px_34px_rgba(16,28,50,0.16)] bg-[#F3EFEB] max-lg:!transform-none"
             >
               <img
                 src={ASSETS.showroom.aboutPhoropter}
@@ -190,7 +190,7 @@ export function AboutSection() {
               style={{ y: fittingY }}
               whileHover={shouldReduceMotion ? undefined : { y: -6, scale: 1.02 }}
               transition={{ duration: 0.3 }}
-              className="w-44 sm:w-56 aspect-[16/10] rounded-[1.5rem] overflow-hidden border-4 border-[#FAF7F4] shadow-[0_16px_38px_rgba(16,28,50,0.16)] bg-[#F3EFEB] will-change-transform"
+              className="w-40 sm:w-56 aspect-[16/10] rounded-2xl sm:rounded-[1.5rem] overflow-hidden border-4 border-[#FAF7F4] shadow-[0_14px_34px_rgba(16,28,50,0.16)] bg-[#F3EFEB] max-lg:!transform-none"
             >
               <img
                 src={ASSETS.showroom.aboutFitting}

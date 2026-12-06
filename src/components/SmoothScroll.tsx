@@ -8,13 +8,14 @@ export function SmoothScroll() {
     const prefersReduced = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
-    if (prefersReduced) return;
+    // Keep native hardware touch inertia on mobile/tablet; use Lenis for mouse/trackpad
+    const isFinePointer = window.matchMedia("(pointer: fine)").matches;
+    if (prefersReduced || !isFinePointer) return;
 
     const lenis = new Lenis({
       lerp: 0.1,
       smoothWheel: true,
       wheelMultiplier: 1.0,
-      touchMultiplier: 1.25,
     });
 
     const ro = new ResizeObserver(() => {
