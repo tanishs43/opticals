@@ -1,0 +1,30 @@
+[
+  {
+    "id": "gal-01",
+    "title": "Sunlit Showroom Atelier",
+    "category": "Showroom",
+    "imageUrl": "/assets/showroom/showroom-main.svg",
+    "createdAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "gal-02",
+    "title": "Emerald Signature Frame",
+    "category": "Frames",
+    "imageUrl": "/assets/products/hero-frame.png",
+    "createdAt": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "id": "gal-03",
+    "title": "Optical Lens Surfacing",
+    "category": "Eye Care",
+    "imageUrl": "/assets/banners/eyecare-lens.svg",
+    "createdAt": "2026-12-03T10:00:00.000Z"
+  },
+  {
+    "id": "gal-04",
+    "title": "Aarav Obsidian Wayfarer",
+    "category": "Lookbook",
+    "imageUrl": "/assets/products/arjun-wayfarer.svg",
+    "createdAt": "2026-12-04T10:00:00.000Z"
+  }
+]

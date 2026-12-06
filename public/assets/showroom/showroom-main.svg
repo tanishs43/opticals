@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F1EA"/>
+      <stop offset="100%" stop-color="#E5DDD2"/>
+    </linearGradient>
+    <linearGradient id="sunbeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#wall)"/>
+  <polygon points="0,0 480,0 820,720 180,720" fill="url(#sunbeam)"/>
+  <rect x="140" y="120" width="920" height="440" rx="8" fill="#FAF7F4" stroke="#D7CEC2" stroke-width="2"/>
+  <rect x="200" y="180" width="240" height="320" rx="120" fill="#EFE9E0" stroke="#D3C8B8" stroke-width="1.5"/>
+  <rect x="480" y="180" width="240" height="320" rx="120" fill="#EFE9E0" stroke="#D3C8B8" stroke-width="1.5"/>
+  <rect x="760" y="180" width="240" height="320" rx="120" fill="#EFE9E0" stroke="#D3C8B8" stroke-width="1.5"/>
+  <rect x="240" y="340" width="160" height="8" rx="4" fill="#C7B9A5"/>
+  <rect x="520" y="340" width="160" height="8" rx="4" fill="#C7B9A5"/>
+  <rect x="800" y="340" width="160" height="8" rx="4" fill="#C7B9A5"/>
+  <rect x="140" y="560" width="920" height="90" fill="#DFD5C7"/>
+  <text x="600" y="612" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#101C32" fill-opacity="0.65" letter-spacing="8">VISTARA ATELIER &amp; SHOWROOM</text>
+</svg>
